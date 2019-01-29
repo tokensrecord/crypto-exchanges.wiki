@@ -1,4 +1,4 @@
 Crypto Exchange List
 
-Binance
-Bittrex
+[Binance](https://www.binance.com) 
+[Bittrex](https://bittrex.com)
