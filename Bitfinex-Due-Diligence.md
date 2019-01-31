@@ -15,7 +15,7 @@ Know Your Customer (KYC) | YES
 Param | Result | Comments
  -- | -- | -- 
 Team | + | JL van der Velde, CEO - CEO in PAG Asia Inc.; CSO & Co-founder in Tuxia GmbH; Managing Directorin Amos Ltd.
-Fiat Support | + | YEST
+Fiat Support | + | YES
 Company | + | iFinex Inc, Taiwan, Taipei
 Development | - | No Info
 Vesting | - | No Details
