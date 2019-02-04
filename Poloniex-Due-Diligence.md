@@ -2,7 +2,7 @@
 
 Based in the United States, Poloniex is a leading digital asset exchange offering a wide variety of digital assets.
 
-[Poloniex page on TokensRecord.com](https://tokensrecord.com/project/poloniex)
+[Poloniex on TokensRecord.com](https://tokensrecord.com/project/poloniex)
 
 ### Details
 Title | Value
